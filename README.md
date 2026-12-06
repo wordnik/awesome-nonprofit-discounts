@@ -146,3 +146,7 @@ All services require 501c3 determination letter unless otherwise indicated.
   - Pro plan free for 12 months, renewable each year while the organization is still registered
   - Registered nonprofits in any country; 501c3 not required (a listing in a national charity register, or a 501(c) exemption in the US, qualifies). Groups under a fiscal sponsor are decided case by case
   - For the organization itself, not for individuals or agencies building for nonprofit clients
+* [Simafri](https://www.simafri.com/en/free-website-for-nonprofits/)
+  - Fondation Simafri builds, hosts, secures and updates a website for eligible nonprofits free of charge: hosting, SSL certificate, email addresses at the nonprofit's domain, content updates on request and audience insights included; the website and the domain belong to the nonprofit
+  - Legally registered nonprofits with a cause of general interest (inclusion, health, education, disability, social action, culture, environment), at least one year of visible activity, their own domain name and a single point of contact; political or divisive causes are not eligible. The page asks for the registration documents and bylaws, not for 501(c)(3) status
+  - The website presents the program on a page linked from its footer; a limited number of nonprofits is taken on each month
