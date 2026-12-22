@@ -97,6 +97,8 @@ All services require 501c3 determination letter unless otherwise indicated.
   - 50% discount on all plans other than the "Intro" plan
 * [UptimeRobot](https://uptimerobot.com/sponsorship/)
   - Sponsored Solo or Team plan free for one year, renewable. Available to non-profits worldwide; 501c3 status not required.
+* [AdGrantOps](https://adgrantops.com)
+  - Free read-only 501(c)(3) Google Ad Grants compliance scanner, MIT script generator ([ad-grants-compliance-script-generator](https://adgrantops.com/tools/ad-grants-compliance-script-generator)), and open-source policy linter ([jason11758/ad-grants-audit](https://github.com/jason11758/ad-grants-audit)) built for 501(c)(3) nonprofits managing Google Ad Grants accounts.
 
 ## Payment processing
 
