@@ -95,6 +95,8 @@ All services require 501c3 determination letter unless otherwise indicated.
   - Up to 5 hosts of New Relic APM Pro FREE and more
 * [HostedMetrics](https://hostedmetrics.com/)
   - 50% discount on all plans other than the "Intro" plan
+* [Pathly](https://pathlyhq.com/en/free-for-nonprofits-and-open-source)
+  - 3 browser checks free (donation form, membership, contact, login), replayed every hour with a screenshot alert when a step breaks. No card. Available to registered nonprofits worldwide; 501c3 status not required. Limited places, then a waiting list; a badge or link is asked in return.
 * [UptimeRobot](https://uptimerobot.com/sponsorship/)
   - Sponsored Solo or Team plan free for one year, renewable. Available to non-profits worldwide; 501c3 status not required.
 * [AdGrantOps](https://adgrantops.com)
