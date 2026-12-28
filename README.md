@@ -144,6 +144,9 @@ All services require 501c3 determination letter unless otherwise indicated.
 
 ## Website and App Builders
 
+* [AgencyX](https://agencyx.dev/websites-for/non-profits-charities)
+  - 3 editors instead of 1 on the Free plan (10 pages, 10 blog posts, 250 MB storage, AgencyX address and badge); not time-limited
+  - Registered charities and nonprofits; 501c3 not required (a CRA business number, US EIN or UK charity number can be used). Apply in the app under Manage > Plan & billing with the registration number; checked by hand
 * [Kliv](https://kliv.dev/en/nonprofits)
   - Pro plan free for 12 months, renewable each year while the organization is still registered
   - Registered nonprofits in any country; 501c3 not required (a listing in a national charity register, or a 501(c) exemption in the US, qualifies). Groups under a fiscal sponsor are decided case by case
