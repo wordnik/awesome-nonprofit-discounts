@@ -137,6 +137,10 @@ All services require 501c3 determination letter unless otherwise indicated.
 
 * [Buffer](https://buffer.com/nonprofits)
   - 50% discount
+* [Postkey](https://postkey.pro/for/nonprofits)
+  - 50% ongoing discount on any paid plan (monthly or yearly), plus a permanent Free tier (2 social accounts, no credit card).
+  - Covers 21-network post scheduling, official-API Instagram, Messenger, and X DM automation, and remote OAuth 2.1 MCP access for Claude and ChatGPT.
+  - Registered US 501(c)(3) nonprofits, international charities/NGOs, public libraries, museums, and fiscally sponsored projects qualify; email support@postkey.pro to verify.
   
 ## Source control
 
